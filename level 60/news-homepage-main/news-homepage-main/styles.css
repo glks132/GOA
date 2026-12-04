@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+}
+
+#title {
+    display: flex;
+    justify-content: space-between;
+}
+
+ol {
+    list-style-type: none;
+    display: flex;
+    margin-right: 200px;
+    gap: 20px;
+    color: hsl(236, 13%, 42%);
+}
+
+
+#list {
+    text-align: end;
+}
+
+
+#middle img {
+    width: 700px;
+    height: 300px;
+}
+
+#middle b {
+    font-size: 50px;
+    word-spacing: 0.1px;
+
+}
+
+#bdivs {
+    display: flex;
+    flex-direction: column;
+    line-height: 0.8;
+}
+
+#next {
+    display: flex;
+    gap: 100px;
+}
+
+
+#pp {
+    line-height: 1.6;
+}
+
+
+button {
+    background-color: hsl(5, 85%, 63%);
+    border: none;
+    width: 125px;
+    height: 30px;
+    font-weight: bolder;
+}
+
+
+#nextdiv {
+    background-color: hsl(240, 100%, 5%);
+    color: white;
+    width: 300px;
+    height: 450px;
+    position: absolute;
+    bottom: 116px;
+    left: 740px;
+    padding: 10px;
+
+}
+
+#nextdiv h1 {
+    color: hsl(35, 77%, 62%);
+    margin-bottom: 40px;
+}
+
+#nextdiv p {
+    color: hsl(233, 8%, 79%);
+    font-size: small;
+}
+
+hr {
+    border: hsl(236, 13%, 42%) 1px solid;
+}
+
+.divv {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: small;
+}
+
+.text span {
+    font-size: x-large;
+    font-weight: bold;
+    color: hsl(5, 85%, 63%);
+}
+
+.text h2 {
+    margin: 0;
+
+}
+
+.text p {
+    margin: 0;
+
+    line-height: 1.4;
+}
+
+.divv img {
+    width: 100px;
+}
